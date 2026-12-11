@@ -9,7 +9,7 @@ test.beforeEach(async ({ loginPage }) => {
 
 });
 
-test('login page title test with fix', async ({ loginPage }) => {
+test('Testing the login page title test with fix', async ({ loginPage }) => {
 meta({priority:'P2' , severity:'major' , owner:'AKshayT' , story:'US02', epic:'ep321', feature:'54', issue:'bug21'});
 
     let pageTitle = await loginPage.getPageTitle();
@@ -24,7 +24,7 @@ meta({priority:'P3' , severity:'minor' , owner:'sangita' , story:'US12', epic:'e
     expect(await loginPage.isForgottenpslinkexist()).toBeTruthy();
 });
 
-test('user is able to login ', async ({ loginPage, homePage }) => {
+test('user is now able to login ', async ({ loginPage, homePage }) => {
 meta({priority:'P4' , severity:'critical' , owner:'ramesh' , story:'US022', epic:'ep98', feature:'87', issue:'bug43'});
 
     await loginPage.DoLogin(process.env.USER_NAME!, process.env.PASS_WORD!);
